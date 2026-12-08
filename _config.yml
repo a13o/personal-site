@@ -3,7 +3,7 @@ title: a13o
 author: Andrew Pellerano
 description: Behold my creative works
 baseurl: ""
-url: http://a13o.com
+url: https://a13o.com
 date_format: "%b %-d, %Y"
 header_pages:
  - about.md
