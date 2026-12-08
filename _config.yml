@@ -3,7 +3,9 @@ title: a13o
 author: Andrew Pellerano
 description: Behold my creative works
 baseurl: ""
+# Keep the published Atom IDs while matching the live site's HTTPS canonical links.
 url: http://a13o.com
+canonical_origin: https://a13o.com
 date_format: "%b %-d, %Y"
 header_pages:
  - about.md
@@ -113,26 +115,17 @@ text:
   og_locale: 'en_US'
 
 # Build settings
+timezone:     Etc/UTC
 markdown:     kramdown
-redcarpet:
-  extensions: ['smart', 'tables', 'with_toc_data']
 permalink:    /:title:output_ext
 paginate:     5
 sass:
   style: compressed
+  sourcemap: development
 plugins:
   - jekyll-feed
   - jekyll-paginate
   - jekyll-sitemap
-
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - CNAME
+  - script/
