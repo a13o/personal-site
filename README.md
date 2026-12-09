@@ -4,7 +4,7 @@ Jekyll builds the site and GitHub Pages hosts it at `a13o.com`. Pull requests ru
 
 ## Local development
 
-Jekyll downloads the pinned Pixyll release from GitHub when it builds the site. The layouts, includes, and Sass partials in this repository override the upstream theme. The stylesheet entry point at `css/pixyll.scss` is part of the site.
+Jekyll downloads the pinned Pixyll release from GitHub when it builds the site. The layouts, includes, and Sass partials in this repository override the upstream theme. The stylesheet entry point at `css/pixyll.scss` is part of the site. Sass partials that use shared variables are kept locally so they can load those variables through `@use`.
 
 Install the Ruby version in [`.ruby-version`](.ruby-version). On macOS or Linux, use a Ruby version manager. On Windows, use [RubyInstaller with Devkit](https://rubyinstaller.org/downloads/archives/) for x64 and complete the MSYS2 toolchain setup when prompted.
 
