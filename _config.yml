@@ -115,6 +115,7 @@ text:
   og_locale: 'en_US'
 
 # Build settings
+remote_theme: johno/pixyll@v2.14.1
 timezone:     Etc/UTC
 markdown:     kramdown
 permalink:    /:title:output_ext
@@ -125,6 +126,7 @@ sass:
 plugins:
   - jekyll-feed
   - jekyll-paginate
+  - jekyll-remote-theme
   - jekyll-sitemap
 exclude:
   - CNAME
